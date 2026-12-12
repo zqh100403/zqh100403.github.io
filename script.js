@@ -4,9 +4,9 @@ const CONFIG = {
   douyinId: "Zqh_GEM19910816",
   biliUid: "517295909",
   githubUser: "Qinghan0403",
-  qrWechat: "./img/wx.png",
-  qrQQ: "./img/qq.png",
-  qrDouyin: "./img/dy.png",
+  qrWechat: "./wx.png",
+  qrQQ: "./qq.png",
+  qrDouyin: "./dy.png",
   avatar: "",
   douyinAvatar: "",
   biliAvatar: "",
@@ -297,7 +297,7 @@ function initQrModal() {
       region: "G.E.M. · 华语流行乐女歌手",
       desc: "邓紫棋拥有极具爆发力的嗓音和卓越的创作才华。从《泡沫》到《光年之外》，她的音乐融合了流行、R&B与摇滚，传递着坚韧与热爱。",
       link: "https://music.163.com/#/artist?id=7763",
-      img: "./img/dzq.png"
+      img: "./dzq.png"
     },
     cyx: {
       type: "singer",
@@ -305,7 +305,7 @@ function initQrModal() {
       region: "Eason Chan · 华语流行乐男歌手",
       desc: "陈奕迅被誉为“歌神”接班人。他的歌声细腻深情，无论是《十年》的遗憾，还是《浮夸》的呐喊，总能精准击中听众的内心。",
       link: "https://music.163.com/#/artist?id=2116",
-      img: "./img/cyx.png"
+      img: "./cyx.png"
     }
   };
 
@@ -590,14 +590,12 @@ function playEasterEgg() {
   const W = window.innerWidth;
   const H = window.innerHeight;
 
-  // 黑色遮罩
   const overlay = document.createElement("div");
   overlay.className = "egg-overlay";
   document.body.appendChild(overlay);
   void overlay.offsetWidth;
   overlay.classList.add("show");
 
-  // Canvas
   const canvas = document.createElement("canvas");
   canvas.className = "egg-canvas";
   canvas.width = W * dpr;
@@ -606,7 +604,6 @@ function playEasterEgg() {
   const ctx = canvas.getContext("2d");
   ctx.scale(dpr, dpr);
 
-  // 字号与换行
   const FONT_FAMILY = '-apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif';
   const maxW = W * 0.86;
   let fontSize = Math.min(56, W * 0.085);
@@ -626,7 +623,6 @@ function playEasterEgg() {
   const totalTextH = lines.length * lineHeight;
   const startY = H / 2 - totalTextH / 2 + lineHeight / 2;
 
-  // 离屏采样
   const off = document.createElement("canvas");
   off.width = W;
   off.height = H;
@@ -666,7 +662,6 @@ function playEasterEgg() {
     }
   }
 
-  // 时间线
   const T_GROW_START = 100;
   const T_GROW_END = 1000;
   const T_PARTICLE_START = 1100;
@@ -711,7 +706,6 @@ function playEasterEgg() {
     ctx.clearRect(0, 0, W, H);
 
     if (t < T_PARTICLE_START) {
-      // ===== 文字放大阶段 =====
       let p = 0;
       if (t > T_GROW_START) {
         p = Math.min(1, (t - T_GROW_START) / (T_GROW_END - T_GROW_START));
@@ -739,7 +733,6 @@ function playEasterEgg() {
         ctx.shadowColor = "transparent";
       }
     } else {
-      // ===== 粒子消散阶段 =====
       const pt = t - T_PARTICLE_START;
       ctx.globalCompositeOperation = "lighter";
 
