@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fbfbfd" />
+  <meta name="description" content="相遇亂世以外 — 抖音 / B站 内容创作者。在这里找到我的微信、QQ、抖音、B站与 GitHub 作品。" />
+  <title>相遇亂世以外</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230071e3'/%3E%3Ctext x='50' y='52' font-size='52' text-anchor='middle' dominant-baseline='middle' fill='%23fff' font-family='sans-serif'%3E%E7%9B%B8%3C/text%3E%3C/svg%3E" />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <div class="bg-aurora">
+    <div class="a1"></div>
+    <div class="a2"></div>
+    <div class="a3"></div>
+  </div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-brand" id="navBrand">相遇亂世以外</div>
+    <div class="nav-links">
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="切换深色模式">◐</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero wrap" id="hero">
+      <div class="hero-avatar reveal">
+        <img id="avatar" alt="头像" referrerpolicy="no-referrer" />
+      </div>
+
+      <div class="hero-clock reveal" style="--d: .05s">
+        <span id="locationText" style="display: none;">📍 定位中...</span>
+        <span class="divider" id="locDivider" style="display: none;">|</span>
+
+        <span id="weatherText" style="display: none;">☀️ 25°C</span>
+        <span class="divider" id="weatherDivider" style="display: none;">|</span>
+
+        <span id="clockText">00:00</span>
+        <span class="divider">|</span>
+        <span id="greetingText">你好</span>
+      </div>
+
+      <h1 class="reveal" style="--d: .1s" id="heroName">相遇亂世以外</h1>
+      <p class="reveal" style="--d: .16s">抖音 / B站 内容创作者</p>
+      <div class="hero-actions reveal" style="--d: .24s">
+        <a class="btn btn-primary" id="heroQQ" href="#">加个好友</a>
+        <a class="btn btn-ghost" id="heroBili" href="#" target="_blank" rel="noopener noreferrer">前往 B站 &rsaquo;</a>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2 class="section-title reveal">在这些地方找到我。</h2>
+
+      <div class="grid">
+        <div class="tile reveal" style="--d: .05s" id="tileWechat" role="button" tabindex="0" aria-label="查看微信二维码">
+          <div>
+            <h3>微信</h3>
+            <p class="tile-sub">扫码添加</p>
+          </div>
+          <span class="tile-link">查看二维码 &rsaquo;</span>
+        </div>
+
+        <div class="tile reveal" style="--d: .1s" id="tileQQ" role="button" tabindex="0" aria-label="查看 QQ 二维码">
+          <div>
+            <h3>QQ</h3>
+            <p class="tile-sub">3784696374</p>
+          </div>
+          <span class="tile-link">查看二维码 &rsaquo;</span>
+        </div>
+
+        <div class="tile reveal" style="--d: .15s" id="tileDouyin" role="button" tabindex="0" aria-label="查看抖音二维码">
+          <div>
+            <h3>抖音</h3>
+            <p class="tile-sub">@Zqh_GEM19910816</p>
+          </div>
+          <span class="tile-link">查看二维码 &rsaquo;</span>
+        </div>
+
+        <a class="tile reveal" style="--d: .2s" id="tileBili" href="https://space.bilibili.com/517295909" target="_blank" rel="noopener noreferrer">
+          <div>
+            <h3>哔哩哔哩</h3>
+            <p class="tile-sub">UID 517295909</p>
+          </div>
+          <span class="tile-link">打开空间 &rsaquo;</span>
+        </a>
+      </div>
+
+      <div class="copy-row reveal">
+        <button class="copy-chip" id="copyQQ" type="button">复制 QQ 号</button>
+        <button class="copy-chip" id="copyDouyin" type="button">复制抖音号</button>
+        <button class="copy-chip" id="copyBili" type="button">复制 B站 UID</button>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2 class="section-title reveal">关于我的标签。</h2>
+      <div class="tags-container reveal" style="--d: .05s">
+        <span class="tag-pill">🎮 三角洲</span>
+        <span class="tag-pill">🎵 听邓紫棋</span>
+        <span class="tag-pill">👟 小绿鞋</span>
+        <span class="tag-pill">💻 折腾代码</span>
+        <span class="tag-pill">📷 记录生活</span>
+        <span class="tag-pill">🌙 夜猫子</span>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2 class="section-title reveal">喜欢的歌手。</h2>
+      <div class="singer-grid">
+        <div class="singer-card reveal" style="--d: .05s" id="tileDzq" role="button" tabindex="0" aria-label="查看邓紫棋简介">
+          <img class="singer-img" src="./img/dzq.png" alt="邓紫棋" loading="lazy">
+          <div class="singer-info">
+            <h3 class="singer-name">邓紫棋</h3>
+            <p class="singer-desc">G.E.M. · Gloria Tang · 《光年之外》《泡沫》</p>
+          </div>
+        </div>
+
+        <div class="singer-card reveal" style="--d: .12s" id="tileCyx" role="button" tabindex="0" aria-label="查看陈奕迅简介">
+          <img class="singer-img" src="./img/cyx.png" alt="陈奕迅" loading="lazy">
+          <div class="singer-info">
+            <h3 class="singer-name">陈奕迅</h3>
+            <p class="singer-desc">Eason Chan · 《十年》《浮夸》</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2 class="section-title reveal">GitHub 作品。</h2>
+      <div class="gh-wrapper reveal" style="--d: .05s">
+        <div class="gh-header">
+          <img id="ghAvatar" src="https://github.com/Qinghan0403.png" alt="Qinghan0403" loading="lazy" referrerpolicy="no-referrer" />
+          <div class="gh-main">
+            <strong>Qinghan0403</strong>
+            <p>这是我早期的 GitHub 账号，现已无法登录。下面的公开作品仍可正常访问。</p>
+          </div>
+          <a class="gh-link" id="ghProfileLink" href="https://github.com/Qinghan0403" target="_blank" rel="noopener noreferrer">前往主页 &rsaquo;</a>
+        </div>
+        <div class="repo-list" id="repoList">
+          <div class="repo-empty">正在加载作品…</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>© <span id="year"></span> 相遇亂世以外</div>
+      <div>本页访问 <span class="count" id="visitorCount">—</span> 次</div>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal-overlay" id="qrModal">
+    <div class="modal-content" id="modalContentBox">
+      <button class="modal-close" id="modalClose" type="button" aria-label="关闭">✕</button>
+
+      <img id="modalSingerImg" class="singer-modal-cover" src="" alt="歌手背景" style="display: none;">
+
+      <div id="modalQrWrapper" class="modal-qr-wrapper">
+        <img id="modalAvatar" class="modal-avatar" src="" alt="头像" referrerpolicy="no-referrer" />
+        <h3 class="modal-name" id="modalName">相遇亂世以外</h3>
+        <p class="modal-region" id="modalRegion">地区</p>
+
+        <img class="qr-image" id="modalQrImage" src="" alt="二维码">
+        <p class="modal-tip" id="modalTip">扫一扫添加我为朋友</p>
+      </div>
+
+      <div id="modalSingerContent" class="singer-modal-body" style="display: none;">
+        <h3 class="singer-modal-name" id="modalSingerName">歌手名字</h3>
+        <p class="singer-modal-desc" id="modalSingerDesc">简介内容</p>
+        <a class="singer-modal-btn" id="modalSingerBtn" href="#" target="_blank" rel="noopener noreferrer">前往主页</a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
